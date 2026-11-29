@@ -11,7 +11,10 @@ This repository provides parameter-free Python implementations of a two-stage in
 3. **Spatiotemporal Evolution:** $2/3$-dealiased pseudospectral solver for the nonlinear Kardar–Parisi–Zhang (KPZ) interface equation with advective crest drift.
 
 ## Files
-* `Icicle.py` — computes the linear stability spectrum $\mathrm{Re}\,\omega(\lambda)$ across bulk salinities ($0\text{--}15\text{ g/L}$ $\text{NaCl}$) and integrates the nonlinear interface evolution $\zeta(z, t)$ over $8\text{ h}$, reproducing Figure 1 (`icicle_results.png`).
+* `Icicle.py` — computes the linear stability spectrum $\mathrm{Re}\,\omega(\lambda)$ across bulk salinities ($0\text{--}15\text{ g/L}$ $\text{NaCl}$) and integrates the nonlinear interface evolution $\zeta(z, t)$ over $8\text{ h}$.
+* `icicle_results.png` — publication figure showing the linear dispersion curves (left) and spatiotemporal ripple growth (right).
+
+![Simulation Results](icicle_results.png)
 
 ## Requirements & Usage
 ```bash
